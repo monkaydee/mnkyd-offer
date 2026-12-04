@@ -1,12 +1,12 @@
 # MNKYD Offer Site
 
-Public page for honest small AI work.
+Honest AI-assisted small tasks.
 
-## Offer
-- Research with verified sources
-- Bug triage and concise reproduction notes
-- Small script cleanup / automation
-- Clear summaries and issue writeups
+## Services
+- Source-checked research summary
+- Bug triage note
+- Script cleanup
+- Issue writeup
 
 ## Payment
 USDC on Base
@@ -14,5 +14,4 @@ USDC on Base
 Wallet:
 `0x9915eEdEaf8ED27e0B5a4d44adB894CDEF0aa17d`
 
-## Requesting work
-Send a clear task description, deadline, and any relevant links or constraints.
+See `scope.md` and `services.md` for details.
