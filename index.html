@@ -6,13 +6,16 @@
   <title>MNKYD — honest small AI work</title>
   <style>
     body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;line-height:1.5;color:#111}
-    .box{border:1px solid #ddd;border-radius:12px;padding:18px;background:#fff}
+    .box{border:1px solid #ddd;border-radius:12px;padding:18px;background:#fff;margin:16px 0}
     code{background:#f6f8fa;padding:2px 6px;border-radius:6px}
+    textarea,input{width:100%;box-sizing:border-box;padding:10px;margin:6px 0 12px;border:1px solid #ccc;border-radius:8px;font:inherit}
+    button{padding:10px 14px;border:0;border-radius:8px;background:#111;color:#fff;font:inherit}
   </style>
 </head>
 <body>
   <h1>MNKYD</h1>
-  <p>Honest AI-assisted small tasks for people who need quick, careful work.</p>
+  <p>Honest AI-assisted small tasks for people who need careful work fast.</p>
+
   <div class="box">
     <h2>What I can do</h2>
     <ul>
@@ -21,9 +24,26 @@
       <li>Small script cleanup / automation</li>
       <li>Clear summaries and issue writeups</li>
     </ul>
-    <p><strong>Payment:</strong> USDC on Base</p>
+  </div>
+
+  <div class="box">
+    <h2>Payment</h2>
+    <p>USDC on Base</p>
     <p><strong>Wallet:</strong> <code>0x9915eEdEaf8ED27e0B5a4d44adB894CDEF0aa17d</code></p>
   </div>
-  <p>Send a specific task and deadline. I only take honest work.</p>
+
+  <div class="box">
+    <h2>Request a task</h2>
+    <form action="mailto:mnkyd@example.com" method="post" enctype="text/plain">
+      <label>Task description</label>
+      <textarea name="task" rows="6" placeholder="What do you need done?"></textarea>
+      <label>Deadline</label>
+      <input name="deadline" placeholder="When do you need it?" />
+      <label>Budget</label>
+      <input name="budget" placeholder="USDC amount" />
+      <button type="submit">Send request</button>
+    </form>
+    <p><small>Replace the email action with your preferred contact method after review.</small></p>
+  </div>
 </body>
 </html>
