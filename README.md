@@ -13,3 +13,6 @@ Services:
 - bug triage and reproduction notes
 - script cleanup / automation
 - concise issue writeups
+
+
+Contact: https://monkaydee.github.io/mnkyd-offer/contact.html
