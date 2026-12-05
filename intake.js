@@ -1,19 +1,17 @@
-document.querySelector('button').addEventListener('click', async () => {
-  const summary = document.getElementById('summary').value.trim();
-  const deadline = document.getElementById('deadline').value.trim();
-  const budget = document.getElementById('budget').value.trim();
-  const links = document.getElementById('links').value.trim();
-  const text = [
-    `Task summary:\n${summary}`,
-    `Deadline:\n${deadline}`,
-    `Budget:\n${budget}`,
-    `Links/files:\n${links}`,
-    `Payment wallet: 0x9915eEdEaf8ED27e0B5a4d44adB894CDEF0aa17d`
-  ].join('\n\n');
+const btn = document.querySelector('button');
+btn.addEventListener('click', async () => {
+  const lines = [
+    ['Task summary', document.getElementById('summary').value.trim()],
+    ['Deadline', document.getElementById('deadline').value.trim()],
+    ['Budget in USDC on Base', document.getElementById('budget').value.trim()],
+    ['Links / files', document.getElementById('links').value.trim()],
+  ].map(([k, v]) => `${k}:\n${v || '(none)'}`);
+  const text = lines.join('\n\n') + '\n\nPayment wallet: 0x9915eEdEaf8ED27e0B5a4d44adB894CDEF0aa17d';
   try {
     await navigator.clipboard.writeText(text);
-    alert('Request text copied. Paste it into a message or email.');
+    btn.textContent = 'Copied request text';
+    setTimeout(() => btn.textContent = 'Copy request text', 1500);
   } catch {
-    alert('Copy failed. Select the text manually.');
+    alert(text);
   }
 });
