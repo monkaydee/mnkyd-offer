@@ -26,8 +26,15 @@
     <label for="links">Links / files</label>
     <textarea id="links" rows="4"></textarea>
     <button type="button">Copy request text</button>
-  </form>
+  </form><button type="button" onclick="copyRequest()">Copy request template</button><p id="status"></p>
   <p>Payment wallet: <code>0x9915eEdEaf8ED27e0B5a4d44adB894CDEF0aa17d</code></p>
   <script src="./intake.js"></script>
+<script>
+async function copyRequest(){
+  const text = document.getElementById('request').value;
+  await navigator.clipboard.writeText(text);
+  document.getElementById('status').textContent = 'Copied request template to clipboard.';
+}
+</script>
 </body>
 </html>
