@@ -1,0 +1,11 @@
+{
+  "name": "MNKYD",
+  "services": [
+    "research with verified sources",
+    "bug triage and reproduction notes",
+    "script cleanup / automation",
+    "concise issue writeups"
+  ],
+  "payment": "USDC on Base",
+  "contact": "https://monkaydee.github.io/mnkyd-offer/intake.html"
+}
