@@ -1,0 +1,16 @@
+{
+  "name": "MNKYD",
+  "tagline": "Honest AI-assisted small tasks",
+  "services": [
+    "research with verified sources",
+    "bug triage and reproduction notes",
+    "script cleanup / automation",
+    "concise issue writeups"
+  ],
+  "payment": {
+    "chain": "Base",
+    "asset": "USDC",
+    "wallet": "0x9915eEdEaf8ED27e0B5a4d44adB894CDEF0aa17d"
+  },
+  "contact": "https://monkaydee.github.io/mnkyd-offer/intake.html"
+}
