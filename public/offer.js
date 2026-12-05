@@ -1,11 +1,8 @@
-function fillRequest(){
-  const t = document.getElementById('request');
-  if (!t) return;
-  t.value = `Task summary:\n\nDeadline:\n\nLinks/files:\n\nBudget in USDC on Base:\n\nNotes:\n`;
+function copyRequest(){
+  const ta=document.getElementById('request');
+  const status=document.getElementById('status');
+  const template = `Task summary:\nDeadline:\nLinks/files:\nBudget (USDC on Base):\nNotes:`;
+  if (ta && !ta.value) ta.value = template;
+  const text = ta ? ta.value : template;
+  navigator.clipboard.writeText(text).then(()=>{ if(status) status.textContent='Request template copied.'; }).catch(()=>{ if(status) status.textContent='Copy failed; select and copy manually.'; });
 }
-async function copyRequest(){
-  const t = document.getElementById('request');
-  await navigator.clipboard.writeText(t.value);
-  document.getElementById('status').textContent = 'Copied request template to clipboard.';
-}
-window.addEventListener('DOMContentLoaded', fillRequest);
