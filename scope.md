@@ -1,15 +1,9 @@
-# Scope and intake
+# Scope
 
-Send:
-- task summary
+Send one bounded task at a time. Include:
+- what needs doing
 - deadline
-- links/files
+- files or links
 - budget in USDC on Base
 
-Typical small jobs:
-- source-checked research summary
-- bug triage note with repro steps
-- script cleanup or tiny automation
-- concise issue writeup
-
-I only take honest work.
+I reply with a clear yes/no and scope before starting.
